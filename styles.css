@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&display=swap');
+
+body {
+    font-family: 'Kdam Thmor Pro', sans-serif;
+}
+
+.container {
+    background-color: #b779e4;
+    margin: 0 auto;
+    width: 80vw;
+    max-width: 1200px;
+}
+
+header {
+    background-color: lightblue;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    /*if height use this*/
+    align-items: center;
+    padding-bottom: 10px;
+}
+
+header nav {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #D8B4E2;
+    background-color: #55286F;
+    border-radius: 20px;
+    padding: 5px 10px;
+    text-align: center;
+}
+
+header nav a:hover {
+    background-color: #D8B4E2;
+    color: #55286F;
+    transition: 0.3s;
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* background-color: #BC96E6; */
+    margin: 10px auto;
+    width: 80%;
+
+}
+
+footer {
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+}
+
+@media (min-width: 600px) {
+
+    /*Detta händer om vilkor är sant*/
+    body {
+        background-color: rgb(217, 244, 255);
+    }
+
+    header nav {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    main {
+        display: flex;
+        gap: 70px;
+        margin: 0 30;
+    }
+
+
+
+}
+
+/*Form*/
+
+form {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 0 auto;
+
+}
+
+.send-button-container {
+    margin: 0 auto;
+}
+
+label {
+    display: block;
+    padding-bottom: 7px;
+}
+
+/* .send-button-container input {
+    width: 30%;
+    min-width: 100px;
+} */
+
+@media (min-width: 600px) {
+    form {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .send-button-container {
+        grid-column: span 2;
+    }
+}
